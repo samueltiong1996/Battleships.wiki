@@ -11,4 +11,7 @@ The game is played on four grids, two for each player. The grids are typically s
 
 Before play begins, each player secretly arranges their ships on their primary grid. Each ship occupies a number of consecutive squares on the grid, arranged either horizontally or vertically. The number of squares for each ship is determined by the type of the ship. The ships cannot overlap (i.e., only one ship can occupy any given square in the grid). The types and numbers of ships allowed are the same for each player. These may vary depending on the rules.
 
+#Game Screen and Flow
+
+Below is some of the basic screenshot of how the BattleShip played by players and how they start to connect to each other with some simple options in the game.
 
