@@ -24,3 +24,6 @@ The game doesn't require much. Since it's evolution, the game used to be played 
 1) 4 numbered grids, two for each player
 2) Ships for each player 
 3) A grid to record the shots.
+
+## Ships
+![](https://camo.githubusercontent.com/1f343418ac2eb692a03e74e34cb1615faea8a517/687474703a2f2f7777772e746172676574732e77732f6173736574732f626174746c65736869702d7461726765742d332d736d616c6c3330302e676966)
