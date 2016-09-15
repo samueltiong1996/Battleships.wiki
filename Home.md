@@ -25,7 +25,7 @@ Before play begins, each player secretly arranges their ships on their primary g
 
 Below is some of the basic screenshot of how the BattleShip played by players and how they start to connect to each other with some simple options in the game.
 
-![Intro of the Game](https://www.google.com/search?hl=zh-CN&biw=1366&bih=667&site=imghp&tbm=isch&sa=1&q=battleships+game&oq=battleships+game&gs_l=img.3..0i19k1l8j0i30i19k1l2.1647.2311.0.2595.4.4.0.0.0.0.143.413.0j3.3.0....0...1c.1.64.img..1.3.412...0i5i30k1.c9lYUT6X0D8#imgrc=XEhDD3ZUnZf1hM%3A)
+![Player fighting each other](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwj1jPfkuZHPAhVKjpQKHUoDC2kQjRwIBw&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DM3bhTq7pQaU&psig=AFQjCNEZGW9l4S9ILWXXm2OthQNRyNfpvw&ust=1474031600201555)
 
 
 
