@@ -52,6 +52,8 @@ The picture above show the opponent has leave the game after losing the match.
 
 Above is the simple tools for the game where player can randomise the game, reset, and also review archive.
 
+Below is a simple flow diagram to show how the game goes.
+![](https://lh3.googleusercontent.com/xIFIQquj8QDwXzQITVqTnn5EpnwvmCZ0c5qTHcO0tL4TUv4xGSEqknp3xWWDKX0h75Ren_uNEQ=w1366-h768-rw-no)
 ***
 
 
