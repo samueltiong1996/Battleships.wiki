@@ -25,8 +25,8 @@ Before play begins, each player secretly arranges their ships on their primary g
 
 Below is some of the basic screenshot of how the BattleShip played by players and how they start to connect to each other with some simple options in the game.
 
-
-
+![](images/Intro.png)
+This is the intro to the Battleship
 
 
 ***
@@ -40,9 +40,9 @@ Below is some of the basic screenshot of how the BattleShip played by players an
 
 # Gameplay
 
-battleship is a game involved of two players that both of them will need to find the spot where the opponent put their battleships and hit it. So, how does the battleship work? The game is made with a 5x5 board, which equals to 25 blocks in a square shape. There will be 5 hidden ships which the player will have to choose a spot and place it and opponent will have to figure out which spot will the ship located and hit it.
+Battleship is a game involved of two players that both of them will need to find the spot where the opponent put their battleships and hit it. So, how does the battleship work? The game is made with a 5x5 board, which equals to 25 blocks in a square shape. There will be 5 hidden ships which the player will have to choose a spot and place it and opponent will have to figure out which spot will the ship located and hit it.
 
-If first hit is hitting the ship, the player can hit again until he missed it and it will now change to opponent to take turn to hit. Whoever sink all the ships of opponent will get to win first.
+If first hit is hitting the ship, the player can hit again until he missed it and it will now change to opponent to take turn to hit. Whoever sink all the ships of opponent will get to win first.The game will go on until a player leave the game or giving up. The game do have a simple sound effect which will occur when player make a move, when the player try to hit a spot, there will be a booming sound effect to show or give opponent that the player already make a move , and it is now his turn to attack. The goals of the game is as simple as a piece of cake , the player who sink all the opposing ships will win the game.
 ***
 
 # Assets
