@@ -1,8 +1,7 @@
 Welcome to the Battleships wiki!
 ### Team member: Samuel Tiong, Ali Elmahdi, Thian Fang Siang
 # Battleship
-
-![Battleship](https://goo.gl/images/yMucTr)
+![](https://c2.staticflickr.com/2/1333/1363094393_0a8809b006_z.jpg?zz=1)
 # Overview of Gameplay 
 
 Battleship is a guessing game for two players. It is known worldwide as a pencil and paper game 
