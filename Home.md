@@ -6,9 +6,7 @@ Welcome to the Battleships wiki!
 # Battleship
 ![](https://c2.staticflickr.com/2/1333/1363094393_0a8809b006_z.jpg?zz=1)
 
-
 ***
-
 
 # Overview of Gameplay 
 
@@ -29,6 +27,17 @@ Below is some of the basic screenshot of how the BattleShip played by players an
 
 ![](images/Enteringscreenforbattleship.png)
 
+
+***
+
+
+User Interface
+
+
+***
+
+
+Gameplay
 
 ***
 
