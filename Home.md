@@ -20,7 +20,7 @@ Before play begins, each player secretly arranges their ships on their primary g
 
 ***
 
-
+![](https://lh3.googleusercontent.com/gOdfoqLW1KgaSbFnY4K-QO5gtfjM9EZ9l7EnUdUcCGP7dlHbg7vw8PGzCO6YQh6e2TE4XNbIcQ=w1366-h768-rw-no)
 #Game Screen and Flow
 
 Below is some of the basic screenshot of how the BattleShip played by players and how they start to connect to each other with some simple options in the game.
