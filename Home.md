@@ -20,14 +20,24 @@ Before play begins, each player secretly arranges their ships on their primary g
 
 ***
 
-![](https://lh3.googleusercontent.com/gOdfoqLW1KgaSbFnY4K-QO5gtfjM9EZ9l7EnUdUcCGP7dlHbg7vw8PGzCO6YQh6e2TE4XNbIcQ=w1366-h768-rw-no)
+
 #Game Screen and Flow
 
 Below is some of the basic screenshot of how the BattleShip played by players and how they start to connect to each other with some simple options in the game.
-
-[](images/Intro_1.png)
-This is the intro to the Battleship
-
+![](https://lh3.googleusercontent.com/2FzNAjON-PDvzuTTQOLTmKYAehz_ayTLgMdUATEmSL8PUw77eQ9lbgRo_sUYywD5paJKmF_1Cg=w1366-h768-rw-no)
+This is the intro of the battleship online gameplay
+![](https://lh3.googleusercontent.com/WLq0mPklFf091QyrTtvY8ZX-MAzwGo9psORBu7yve6eGNxIpi3ThI70mqQpFL46Rmv4IvaKPRQ=w1366-h768-rw-no)
+Player require to place all the ships first before start to play with other player.
+![](https://lh3.googleusercontent.com/g_KhSrBUYzUJYR5lp7-zLoOw7WrGDP_fE6rzn6DDn4CzBWkPtE3u-cDGAkBPzBtgnnvNDgQjzA=w1366-h768-rw-no)
+Now both player can start to play and wait take turn to attack.
+![](https://lh3.googleusercontent.com/kMXfNyiTRH17IcEj1qonYPeyUsbZlNhrY4NzPEodDlGUVE86QCYdjALG-v7jo1dllkE_DsMKGg=w1366-h768-rw-no)
+Player take turn.
+![](https://lh3.googleusercontent.com/pVfcjgeRrevBrUKXORQw1rHHbnjgjj1QnMeB474WAeWaudORqbJ7lw2dd7o3_pA0hde9W0q08Q=w1366-h768-rw-no)
+The game show the player has won the game.
+![](https://lh3.googleusercontent.com/v6pD3PoUG7G37o9vI5eUy_2P3I2uqjXN1XVdPfGpkOJxhGW2PjfZaNksfU_iLm7aoNH6mHea0A=w1366-h768-rw-no)
+The picture above show the opponent has leave the game after losing the match.
+![](https://lh3.googleusercontent.com/-f-Mdeyf_FzwjTfB2I-vldMTtELW87fSeXv6zZtGahDOOkJM6ZVmkVmqokZu_douVv-KfKSBZQ=w1366-h768-rw-no)
+Above is the simple tools for the game where player can randomise the game, reset, and also review archive.
 
 ***
 
