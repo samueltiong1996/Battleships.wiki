@@ -5,6 +5,11 @@ Welcome to the Battleships wiki!
 
 # Battleship
 ![](https://c2.staticflickr.com/2/1333/1363094393_0a8809b006_z.jpg?zz=1)
+
+
+***
+
+
 # Overview of Gameplay 
 
 Battleship is a guessing game for two players. It is known worldwide as a pencil and paper game 
