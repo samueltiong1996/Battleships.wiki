@@ -1,4 +1,4 @@
-![]([[images/Intro_1.png)Welcome to the Battleships wiki!
+Welcome to the Battleships wiki!
 ### Team member: Samuel Tiong, Ali Elmahdi, Thian Fang Siang
 
 ***
@@ -25,7 +25,7 @@ Before play begins, each player secretly arranges their ships on their primary g
 
 Below is some of the basic screenshot of how the BattleShip played by players and how they start to connect to each other with some simple options in the game.
 
-[[images/Intro_1.png]]
+[](images/Intro_1.png)
 This is the intro to the Battleship
 
 
