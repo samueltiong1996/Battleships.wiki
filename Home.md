@@ -31,13 +31,13 @@ Below is some of the basic screenshot of how the BattleShip played by players an
 ***
 
 
-User Interface
+# User Interface
 
 
 ***
 
 
-Gameplay
+# Gameplay
 
 ***
 
