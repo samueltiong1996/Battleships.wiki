@@ -15,6 +15,8 @@ Before play begins, each player secretly arranges their ships on their primary g
 
 Below is some of the basic screenshot of how the BattleShip played by players and how they start to connect to each other with some simple options in the game.
 
+
+
 # Assets
 
 The game doesn't require much. Since it's evolution, the game used to be played on basic paper and pen tools. With the evolution of technology in our time, the game could be played online or on various kinds of software. Either way, the game has to involve basic assets. These assets are:
