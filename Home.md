@@ -25,7 +25,7 @@ Before play begins, each player secretly arranges their ships on their primary g
 
 Below is some of the basic screenshot of how the BattleShip played by players and how they start to connect to each other with some simple options in the game.
 
-![Player fighting each other](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwj1jPfkuZHPAhVKjpQKHUoDC2kQjRwIBw&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DM3bhTq7pQaU&psig=AFQjCNEZGW9l4S9ILWXXm2OthQNRyNfpvw&ust=1474031600201555)
+
 
 
 
@@ -40,6 +40,9 @@ Below is some of the basic screenshot of how the BattleShip played by players an
 
 # Gameplay
 
+battleship is a game involved of two players that both of them will need to find the spot where the opponent put their battleships and hit it. So, how does the battleship work? The game is made with a 5x5 board, which equals to 25 blocks in a square shape. There will be 5 hidden ships which the player will have to choose a spot and place it and opponent will have to figure out which spot will the ship located and hit it.
+
+If first hit is hitting the ship, the player can hit again until he missed it and it will now change to opponent to take turn to hit. Whoever sink all the ships of opponent will get to win first.
 ***
 
 # Assets
