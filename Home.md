@@ -58,7 +58,7 @@ Below is a simple flow diagram to show how the game goes.
 
 
 # User Interface
-
+From the screenshot submitted above, we can see that it is a simple online 2D battleship game where player will directed to the home menu screen. Before starting the game, the player will require to move the ships to a particular chosen spot which is one of the game requirement. it require player to think how to place the ship and avoid attack from opponent. After that, we will proceed to fight with each other, the game goes by taking turn until one of the player attack all of ships sink then we will have our winner. When the game ended, the game will ask the player either they want to rematch or end the match. If the player rematch then both will continue by allocate their ships location again. While, if one of the player end the match then both will disconnected from the match. In the game, while player is attacking opponent, the player can hear the sound of booming or dropping sound. The dropping sound is the sound when player din't hit anything, while for the booming sound is the sound for player did hit the ships.
 
 ***
 
