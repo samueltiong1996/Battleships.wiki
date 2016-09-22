@@ -1,5 +1,5 @@
 Welcome to the Battleships wiki!
-### Team member: Samuel Tiong, Ali Elmahdi, Thian Fang Siang
+### Team member: Samuel Tiong, Ali Elmahdi, Thian Fang Siang, Lee Huan Jin
 
 ***
 
