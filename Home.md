@@ -84,3 +84,13 @@ The game doesn't require much. Since it's evolution, the game used to be played 
 ### ![](http://img.bhs4.com/95/D/95D550FDD0C1DD4888B206C17857C36C26110B6B_lis.jpg)
 ## Ships
 ![](https://camo.githubusercontent.com/1f343418ac2eb692a03e74e34cb1615faea8a517/687474703a2f2f7777772e746172676574732e77732f6173736574732f626174746c65736869702d7461726765742d332d736d616c6c3330302e676966)
+
+## funtional issues
+-find and list functional issues of the codes. What works the way it should and what does not?
+
+***
+## Files
+ -a list of all the files, and what each file is for (description)
+ -Are some files (code or resources) not being used or not needed?
+
+
