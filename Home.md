@@ -85,8 +85,9 @@ The game doesn't require much. Since it's evolution, the game used to be played 
 ## Ships
 ![](https://camo.githubusercontent.com/1f343418ac2eb692a03e74e34cb1615faea8a517/687474703a2f2f7777772e746172676574732e77732f6173736574732f626174746c65736869702d7461726765742d332d736d616c6c3330302e676966)
 
-## funtional issues
+## Funtional issues
 -find and list functional issues of the codes. What works the way it should and what does not?
+-bugs
 
 ***
 ## Files
