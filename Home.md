@@ -86,9 +86,10 @@ The game doesn't require much. Since it's evolution, the game used to be played 
 ![](https://camo.githubusercontent.com/1f343418ac2eb692a03e74e34cb1615faea8a517/687474703a2f2f7777772e746172676574732e77732f6173736574732f626174746c65736869702d7461726765742d332d736d616c6c3330302e676966)
 
 ## Funtional issues
--find and list functional issues of the codes. What works the way it should and what does not?
--bugs
-
+###The Gameplay
+-all units cannot be positioned accurately, and i found that it will position the unit 3 rows under where i clicked.
+-there should be four directions (up, down, left, right) in the game preparation page, but there's only 2 instead of 4.
+-the two directions are not functioning properly.
 ***
 ## Files
  -a list of all the files, and what each file is for (description)
