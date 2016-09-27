@@ -87,9 +87,10 @@ The game doesn't require much. Since it's evolution, the game used to be played 
 
 ## Funtional issues
 ###The Gameplay
-####all units cannot be positioned accurately, and i found that it will position the unit 3 rows under where i clicked.
-####there should be four directions (up, down, left, right) in the game preparation page, but there's only 2 instead of 4.
-####the two directions are not functioning properly.
+####-all units cannot be positioned accurately, and i found that it will position the unit 3 rows under where i clicked.
+####-there should be four directions(up, down, left, right) in the game preparation page, but there's only 2 instead of 4.
+####-the two directions are not functioning properly.
+####-players cannot quit or restart the on-going game.
 ***
 ## Files
  -a list of all the files, and what each file is for (description)
