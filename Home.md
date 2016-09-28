@@ -78,11 +78,11 @@ The game doesn't require much. Since it's evolution, the game used to be played 
 ### 2) Ships for each player 
 ### 3) A grid to record the shots.
 
-## Gameboard
+## Gameboard:
 ### ![](http://familygamenightideas.com/wp-content/uploads/2014/02/battleship-by-hasbro-ship-setup-300x175.jpg)
 ### ![](https://camo.githubusercontent.com/d267709bc5300c243be6e4540dcb7f9b18483607/687474703a2f2f616c6c6f6473706963732e72616d626c656f6e2e72752f646174612f323031312d31302d31362f6f6e6c696e652d626174746c65736869702d6d756c7469706c617965722e6a7067)
 ### ![](http://img.bhs4.com/95/D/95D550FDD0C1DD4888B206C17857C36C26110B6B_lis.jpg)
-## Ships
+## Ships:
 ![](https://camo.githubusercontent.com/1f343418ac2eb692a03e74e34cb1615faea8a517/687474703a2f2f7777772e746172676574732e77732f6173736574732f626174746c65736869702d7461726765742d332d736d616c6c3330302e676966)
 
 ## Funtional issues:
