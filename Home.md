@@ -3,12 +3,12 @@ Welcome to the Battleships wiki!
 
 ***
 
-# Battleship
+# Battleship:
 ![](https://c2.staticflickr.com/2/1333/1363094393_0a8809b006_z.jpg?zz=1)
 
 ***
 
-# Overview of Gameplay 
+# Overview of Gameplay:
 
 Battleship is a guessing game for two players. It is known worldwide as a pencil and paper game 
 which dates from World War I. It was published by various companies as a pad-and-pencil game in the 1930s, and was released as a plastic board game by Milton Bradley in 1967.
@@ -21,7 +21,7 @@ Before play begins, each player secretly arranges their ships on their primary g
 ***
 
 
-#Game Screen and Flow
+#Game Screen and Flow:
 
 Below is some of the basic screenshot of how the BattleShip played by players and how they start to connect to each other with some simple options in the game.
 ![](https://lh3.googleusercontent.com/2FzNAjON-PDvzuTTQOLTmKYAehz_ayTLgMdUATEmSL8PUw77eQ9lbgRo_sUYywD5paJKmF_1Cg=w1366-h768-rw-no)
@@ -57,20 +57,20 @@ Below is a simple flow diagram to show how the game goes.
 ***
 
 
-# User Interface
+# User Interface:
 From the screenshot submitted above, we can see that it is a simple online 2D battleship game where player will directed to the home menu screen. Before starting the game, the player will require to move the ships to a particular chosen spot which is one of the game requirement. it require player to think how to place the ship and avoid attack from opponent. After that, we will proceed to fight with each other, the game goes by taking turn until one of the player attack all of ships sink then we will have our winner. When the game ended, the game will ask the player either they want to rematch or end the match. If the player rematch then both will continue by allocate their ships location again. While, if one of the player end the match then both will disconnected from the match. In the game, while player is attacking opponent, the player can hear the sound of booming or dropping sound. The dropping sound is the sound when player din't hit anything, while for the booming sound is the sound for player did hit the ships.
 
 ***
 
 
-# Gameplay
+# Gameplay:
 
 Battleship is a game involved of two players that both of them will need to find the spot where the opponent put their battleships and hit it. So, how does the battleship work? The game is made with a 5x5 board, which equals to 25 blocks in a square shape. There will be 5 hidden ships which the player will have to choose a spot and place it and opponent will have to figure out which spot will the ship located and hit it.
 
 If first hit is hitting the ship, the player can hit again until he missed it and it will now change to opponent to take turn to hit. Whoever sink all the ships of opponent will get to win first.The game will go on until a player leave the game or giving up. The game do have a simple sound effect which will occur when player make a move, when the player try to hit a spot, there will be a booming sound effect to show or give opponent that the player already make a move , and it is now his turn to attack. The goals of the game is as simple as a piece of cake , the player who sink all the opposing ships will win the game.
 ***
 
-# Assets
+# Assets:
 
 The game doesn't require much. Since it's evolution, the game used to be played on basic paper and pen tools. With the evolution of technology in our time, the game could be played online or on various kinds of software. Either way, the game has to involve basic assets. These assets are:
 
@@ -85,14 +85,14 @@ The game doesn't require much. Since it's evolution, the game used to be played 
 ## Ships
 ![](https://camo.githubusercontent.com/1f343418ac2eb692a03e74e34cb1615faea8a517/687474703a2f2f7777772e746172676574732e77732f6173736574732f626174746c65736869702d7461726765742d332d736d616c6c3330302e676966)
 
-## Funtional issues
-###The Gameplay
+## Funtional issues:
+###The Gameplay:
 - all units cannot be positioned accurately, and i found that it will position the unit 3 rows under where i clicked.
 - the two directions(via mouse clicks) are not functioning properly.
 - players cannot quit or restart the on-going game.
 - players can only see 2 characters when entering the player's name in the highscore page. However, upon entering, all three characters can be seen.
-***
-## Files
+
+## Files:
 - A list of all the files, and what each file is for (description)
 - Are some files (code or resources) not being used or not needed?
  
