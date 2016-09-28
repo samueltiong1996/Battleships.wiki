@@ -88,12 +88,12 @@ The game doesn't require much. Since it's evolution, the game used to be played 
 ## Funtional issues
 ###The Gameplay
 ####-all units cannot be positioned accurately, and i found that it will position the unit 3 rows under where i clicked.
-####-the two directions are not functioning properly.
+####-the two directions(via mouse clicks) are not functioning properly.
 ####-players cannot quit or restart the on-going game.
-####-players can only see 2 characters when entering the player's name in the highscore page.
+####-players can only see 2 characters when entering the player's name in the highscore page. However, upon entering, all three characters can be seen.
 ***
 ## Files
  -a list of all the files, and what each file is for (description)
  -Are some files (code or resources) not being used or not needed?
-
+ 
 
