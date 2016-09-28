@@ -74,9 +74,9 @@ If first hit is hitting the ship, the player can hit again until he missed it an
 
 The game doesn't require much. Since it's evolution, the game used to be played on basic paper and pen tools. With the evolution of technology in our time, the game could be played online or on various kinds of software. Either way, the game has to involve basic assets. These assets are:
 
-### 1) 4 numbered grids, two for each player
-### 2) Ships for each player 
-### 3) A grid to record the shots.
+1. 4 numbered grids, two for each player
+2. Ships for each player 
+3. A grid to record the shots.
 
 ## Gameboard:
 ### ![](http://familygamenightideas.com/wp-content/uploads/2014/02/battleship-by-hasbro-ship-setup-300x175.jpg)
